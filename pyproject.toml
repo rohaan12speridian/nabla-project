@@ -20,9 +20,9 @@ classifiers = [
 dependencies = ["numpy>=1.21"]
 
 [project.urls]
-Homepage = "https://github.com/rohaan12speridian/nabla"
-Repository = "https://github.com/rohaan12speridian/nabla"
-Issues = "https://github.com/rohaan12speridian/nabla/issues"
+Homepage = "https://github.com/rohaan12speridian/nabla-project"
+Repository = "https://github.com/rohaan12speridian/nabla-project"
+Issues = "https://github.com/rohaan12speridian/nabla-project/issues"
 
 [project.optional-dependencies]
 experiments = ["scikit-learn>=1.0", "matplotlib>=3.4"]
