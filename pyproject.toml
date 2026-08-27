@@ -1,0 +1,36 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "nabla"
+version = "1.0.0"
+description = "A reverse-mode automatic differentiation engine and neural network library built from scratch in NumPy"
+readme = "README.md"
+requires-python = ">=3.9"
+license = { text = "MIT" }
+authors = [{ name = "Roohan Tariq" }]
+keywords = ["autodiff", "backpropagation", "deep-learning", "transformer", "numpy", "from-scratch"]
+classifiers = [
+  "Intended Audience :: Science/Research",
+  "License :: OSI Approved :: MIT License",
+  "Programming Language :: Python :: 3",
+  "Topic :: Scientific/Engineering :: Artificial Intelligence",
+]
+dependencies = ["numpy>=1.21"]
+
+[project.urls]
+Homepage = "https://github.com/rohaan12speridian/nabla"
+Repository = "https://github.com/rohaan12speridian/nabla"
+Issues = "https://github.com/rohaan12speridian/nabla/issues"
+
+[project.optional-dependencies]
+experiments = ["scikit-learn>=1.0", "matplotlib>=3.4"]
+dev = ["pytest>=7.0", "scikit-learn>=1.0", "matplotlib>=3.4"]
+
+[tool.setuptools.packages.find]
+include = ["nabla*"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+filterwarnings = ["error::RuntimeWarning"]
