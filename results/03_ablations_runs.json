@@ -1,0 +1,290 @@
+{
+  "baseline (2 layers, reversed)|seed0|1200": {
+    "name": "baseline (2 layers, reversed) [seed 0]",
+    "exact_match": 0.788,
+    "parameters": 102336,
+    "minutes": 1.45,
+    "curve": {
+      "step": [
+        200,
+        400,
+        600,
+        800,
+        1000,
+        1200
+      ],
+      "exact_match": [
+        0.0,
+        0.2833333333333333,
+        0.77,
+        0.8,
+        0.7833333333333333,
+        0.8066666666666666
+      ]
+    }
+  },
+  "baseline (2 layers, reversed)|seed1|1200": {
+    "name": "baseline (2 layers, reversed) [seed 1]",
+    "exact_match": 0.903,
+    "parameters": 102336,
+    "minutes": 1.39,
+    "curve": {
+      "step": [
+        200,
+        400,
+        600,
+        800,
+        1000,
+        1200
+      ],
+      "exact_match": [
+        0.2,
+        0.89,
+        0.9266666666666666,
+        0.9233333333333333,
+        0.9166666666666666,
+        0.8766666666666667
+      ]
+    }
+  },
+  "baseline (2 layers, reversed)|seed2|1200": {
+    "name": "baseline (2 layers, reversed) [seed 2]",
+    "exact_match": 0.907,
+    "parameters": 102336,
+    "minutes": 1.35,
+    "curve": {
+      "step": [
+        200,
+        400,
+        600,
+        800,
+        1000,
+        1200
+      ],
+      "exact_match": [
+        0.0,
+        0.9366666666666666,
+        0.9066666666666666,
+        0.91,
+        0.9133333333333333,
+        0.9033333333333333
+      ]
+    }
+  },
+  "natural digit order|seed0|1200": {
+    "name": "natural digit order [seed 0]",
+    "exact_match": 0.968,
+    "parameters": 102336,
+    "minutes": 1.44,
+    "curve": {
+      "step": [
+        200,
+        400,
+        600,
+        800,
+        1000,
+        1200
+      ],
+      "exact_match": [
+        0.2733333333333333,
+        0.8033333333333333,
+        0.8,
+        0.94,
+        0.95,
+        0.9433333333333334
+      ]
+    }
+  },
+  "natural digit order|seed1|1200": {
+    "name": "natural digit order [seed 1]",
+    "exact_match": 0.826,
+    "parameters": 102336,
+    "minutes": 1.39,
+    "curve": {
+      "step": [
+        200,
+        400,
+        600,
+        800,
+        1000,
+        1200
+      ],
+      "exact_match": [
+        0.0,
+        0.62,
+        0.85,
+        0.8166666666666667,
+        0.8333333333333334,
+        0.8
+      ]
+    }
+  },
+  "natural digit order|seed2|1200": {
+    "name": "natural digit order [seed 2]",
+    "exact_match": 0.857,
+    "parameters": 102336,
+    "minutes": 1.36,
+    "curve": {
+      "step": [
+        200,
+        400,
+        600,
+        800,
+        1000,
+        1200
+      ],
+      "exact_match": [
+        0.0033333333333333335,
+        0.59,
+        0.78,
+        0.8666666666666667,
+        0.8866666666666667,
+        0.8633333333333333
+      ]
+    }
+  },
+  "1 layer instead of 2|seed0|1200": {
+    "name": "1 layer instead of 2 [seed 0]",
+    "exact_match": 1.0,
+    "parameters": 52352,
+    "minutes": 0.71,
+    "curve": {
+      "step": [
+        200,
+        400,
+        600,
+        800,
+        1000,
+        1200
+      ],
+      "exact_match": [
+        0.0033333333333333335,
+        0.21333333333333335,
+        0.88,
+        1.0,
+        0.9966666666666667,
+        1.0
+      ]
+    }
+  },
+  "1 layer instead of 2|seed1|1200": {
+    "name": "1 layer instead of 2 [seed 1]",
+    "exact_match": 1.0,
+    "parameters": 52352,
+    "minutes": 0.69,
+    "curve": {
+      "step": [
+        200,
+        400,
+        600,
+        800,
+        1000,
+        1200
+      ],
+      "exact_match": [
+        0.0033333333333333335,
+        0.37333333333333335,
+        0.8166666666666667,
+        1.0,
+        1.0,
+        1.0
+      ]
+    }
+  },
+  "1 layer instead of 2|seed2|1200": {
+    "name": "1 layer instead of 2 [seed 2]",
+    "exact_match": 0.1,
+    "parameters": 52352,
+    "minutes": 0.69,
+    "curve": {
+      "step": [
+        200,
+        400,
+        600,
+        800,
+        1000,
+        1200
+      ],
+      "exact_match": [
+        0.04,
+        0.11333333333333333,
+        0.13,
+        0.08666666666666667,
+        0.11333333333333333,
+        0.07
+      ]
+    }
+  },
+  "no positional embeddings|seed0|1200": {
+    "name": "no positional embeddings [seed 0]",
+    "exact_match": 0.0,
+    "parameters": 101632,
+    "minutes": 1.45,
+    "curve": {
+      "step": [
+        200,
+        400,
+        600,
+        800,
+        1000,
+        1200
+      ],
+      "exact_match": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ]
+    }
+  },
+  "no positional embeddings|seed1|1200": {
+    "name": "no positional embeddings [seed 1]",
+    "exact_match": 0.0,
+    "parameters": 101632,
+    "minutes": 1.43,
+    "curve": {
+      "step": [
+        200,
+        400,
+        600,
+        800,
+        1000,
+        1200
+      ],
+      "exact_match": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ]
+    }
+  },
+  "no positional embeddings|seed2|1200": {
+    "name": "no positional embeddings [seed 2]",
+    "exact_match": 0.002,
+    "parameters": 101632,
+    "minutes": 1.47,
+    "curve": {
+      "step": [
+        200,
+        400,
+        600,
+        800,
+        1000,
+        1200
+      ],
+      "exact_match": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ]
+    }
+  }
+}
